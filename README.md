@@ -37,3 +37,5 @@ iPhone Safari：分享 → 加入主畫面；Android Chrome：選單 → 安裝�
 
 ## 驗收狀態
 V0.3.1 使用者回報回歸通過；人工 10/15 PASS、0 已知失敗、5 待驗收。V1.0.0 候選在開發環境 75 Node 測試、核心 strict tsc、TSX 語法檢查通過。未執行完整 React 型別檢查、Vitest、Vite build、真實瀏覽器 PWA 或備份檔下載還原、GitHub CI/部署。詳見 TEST_RESULTS.txt / TEST_PLAN.md。版本號 1.0.0，發布尚未完成。
+
+首次使用引導先顯示可略過的手機主畫面安裝教學（iPhone Safari / Android Chrome），建議安裝後再輸入名單；既有使用者可從「使用說明與加入主畫面」查看。當日名單於修改或複製摘要時自動儲存，不必另外確認預設名單。

@@ -53,3 +53,5 @@ Phase 1 Gate：上述本機檢查與人工測試通過後才進 Phase 2。尚未
 3. 檢查 dist 只有核准靜態檔、sw.js、manifest、圖示；Chrome Application 檢查 worker 已安裝且 scope 正確，重新載入確保 controlled；選 Offline 或飛航模式再開啟相同網址，確認今日、月曆、排程及修改/重整持久化。測試恢復連線。更新另一 build 時先關閉所有舊頁，重新開啟應使用新版，資料保留；不同 scope cache 不受刪除。Node 模擬測試不是實際瀏覽器驗收。
 4. GitHub main 手動工作流通過，確認正式 HTTPS project subpath（含 trailing slash）載入 manifest/sw/icons/js/css。iPhone Safari、Android Chrome 至少在可取得裝置驗證主畫面及離線；不可把未取得裝置標為 PASS。正式網址不會自動繼承 localhost 名單。
 5. V0.3.1 使用者人工通過 10/15，待驗收：14日跨週限制、休息/恢復、下載備份、還原、完整資料持久化。前兩項可留 UAT 觀察（既有單元測試已覆蓋核心）；備份/還原與持久化在發布前用虛構資料驗證。記錄失敗及回報，不把未驗收標成通過。
+
+- UI 修訂：空白資料首次引導顯示四步驟，安裝說明可收合；三個管理按鈕正確導航，關閉引導後可從使用說明再次查看。檢查今日無「確認預設名單」，修改或複製摘要仍儲存當日紀錄；歷史紀錄建立功能仍在。實體 iPhone / Android 安裝及資料保留待驗收。
