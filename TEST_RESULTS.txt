@@ -1,0 +1,467 @@
+TAP version 13
+# Subtest: legacy categories get distinct deterministic defaults before palette exhausted
+ok 1 - legacy categories get distinct deterministic defaults before palette exhausted
+  ---
+  duration_ms: 7.196291
+  type: 'test'
+  ...
+# Subtest: next default avoids existing resolved colors when possible
+ok 2 - next default avoids existing resolved colors when possible
+  ---
+  duration_ms: 6.399008
+  type: 'test'
+  ...
+# Subtest: color syntax validated, normalized and legacy data accepted
+ok 3 - color syntax validated, normalized and legacy data accepted
+  ---
+  duration_ms: 4.334437
+  type: 'test'
+  ...
+# Subtest: custom color survives persistence and backup roundtrip without touching orders
+ok 4 - custom color survives persistence and backup roundtrip without touching orders
+  ---
+  duration_ms: 16.207748
+  type: 'test'
+  ...
+# Subtest: color changes resolve by category ID, missing category has neutral fallback
+ok 5 - color changes resolve by category ID, missing category has neutral fallback
+  ---
+  duration_ms: 14.37366
+  type: 'test'
+  ...
+# Subtest: foreground meets WCAG 4.5:1 for palette and RGB grid
+ok 6 - foreground meets WCAG 4.5:1 for palette and RGB grid
+  ---
+  duration_ms: 126.76752
+  type: 'test'
+  ...
+# Subtest: more than 12 legacy categories get distinct defaults
+ok 7 - more than 12 legacy categories get distinct defaults
+  ---
+  duration_ms: 1.365412
+  type: 'test'
+  ...
+# Subtest: legacy migration preserves rosters and key; read alone does not rewrite
+ok 8 - legacy migration preserves rosters and key; read alone does not rewrite
+  ---
+  duration_ms: 97.173785
+  type: 'test'
+  ...
+# Subtest: fresh install v3 has no student data
+ok 9 - fresh install v3 has no student data
+  ---
+  duration_ms: 0.367509
+  type: 'test'
+  ...
+# Subtest: invalid new schema fails closed
+ok 10 - invalid new schema fails closed
+  ---
+  duration_ms: 3.318606
+  type: 'test'
+  ...
+# Subtest: damaged source is not overwritten on load
+ok 11 - damaged source is not overwritten on load
+  ---
+  duration_ms: 0.623386
+  type: 'test'
+  ...
+# Subtest: fixed yes, confirm pending, inactive excluded
+ok 12 - fixed yes, confirm pending, inactive excluded
+  ---
+  duration_ms: 0.578105
+  type: 'test'
+  ...
+# Subtest: weekends and invalid dates rejected
+ok 13 - weekends and invalid dates rejected
+  ---
+  duration_ms: 0.388525
+  type: 'test'
+  ...
+# Subtest: three-state confirm and fixed no
+ok 14 - three-state confirm and fixed no
+  ---
+  duration_ms: 36.990454
+  type: 'test'
+  ...
+# Subtest: dates independent, snapshot unaffected by student edits
+ok 15 - dates independent, snapshot unaffected by student edits
+  ---
+  duration_ms: 7.72895
+  type: 'test'
+  ...
+# Subtest: add missing appends active IDs without changing existing choices
+ok 16 - add missing appends active IDs without changing existing choices
+  ---
+  duration_ms: 19.951424
+  type: 'test'
+  ...
+# Subtest: upsert date and persistence roundtrip
+ok 17 - upsert date and persistence roundtrip
+  ---
+  duration_ms: 88.548445
+  type: 'test'
+  ...
+# Subtest: duplicate dates and invalid statuses rejected
+ok 18 - duplicate dates and invalid statuses rejected
+  ---
+  duration_ms: 1.708682
+  type: 'test'
+  ...
+# Subtest: invalid save preserves previous value
+ok 19 - invalid save preserves previous value
+  ---
+  duration_ms: 0.732297
+  type: 'test'
+  ...
+# Subtest: Taipei date changes at Taipei midnight
+ok 20 - Taipei date changes at Taipei midnight
+  ---
+  duration_ms: 36.103198
+  type: 'test'
+  ...
+# Subtest: date arithmetic leap, month, year
+ok 21 - date arithmetic leap, month, year
+  ---
+  duration_ms: 0.561358
+  type: 'test'
+  ...
+# Subtest: calendar Sunday first, leap month and 6-row month
+ok 22 - calendar Sunday first, leap month and 6-row month
+  ---
+  duration_ms: 1.737831
+  type: 'test'
+  ...
+# Subtest: manual restaurant snapshot and threshold retained after edit
+ok 23 - manual restaurant snapshot and threshold retained after edit
+  ---
+  duration_ms: 1.263129
+  type: 'test'
+  ...
+# Subtest: closed or inactive restaurant cannot be manually forced
+ok 24 - closed or inactive restaurant cannot be manually forced
+  ---
+  duration_ms: 0.516509
+  type: 'test'
+  ...
+# Subtest: 14-day and same week constraints; explicit manual exception
+ok 25 - 14-day and same week constraints; explicit manual exception
+  ---
+  duration_ms: 2.423134
+  type: 'test'
+  ...
+# Subtest: future selections checked against earlier edited date
+ok 26 - future selections checked against earlier edited date
+  ---
+  duration_ms: 0.467539
+  type: 'test'
+  ...
+# Subtest: summary includes confirmed and pending only in respective lists
+ok 27 - summary includes confirmed and pending only in respective lists
+  ---
+  duration_ms: 0.354993
+  type: 'test'
+  ...
+# Subtest: calendar Sunday-first column alignment across 48 months; scheduling week remains Monday
+ok 28 - calendar Sunday-first column alignment across 48 months; scheduling week remains Monday
+  ---
+  duration_ms: 20.937412
+  type: 'test'
+  ...
+# Subtest: first launch empty, no real student data
+ok 29 - first launch empty, no real student data
+  ---
+  duration_ms: 29.681346
+  type: 'test'
+  ...
+# Subtest: persist and reload exact validated data
+ok 30 - persist and reload exact validated data
+  ---
+  duration_ms: 33.794732
+  type: 'test'
+  ...
+# Subtest: bad JSON fails rather than silently resetting
+ok 31 - bad JSON fails rather than silently resetting
+  ---
+  duration_ms: 0.876808
+  type: 'test'
+  ...
+# Subtest: unknown schema version rejected
+ok 32 - unknown schema version rejected
+  ---
+  duration_ms: 0.293915
+  type: 'test'
+  ...
+# Subtest: invalid save leaves previous data
+ok 33 - invalid save leaves previous data
+  ---
+  duration_ms: 0.466769
+  type: 'test'
+  ...
+# Subtest: storage failure propagated
+ok 34 - storage failure propagated
+  ---
+  duration_ms: 0.601251
+  type: 'test'
+  ...
+# Subtest: student mode validated
+ok 35 - student mode validated
+  ---
+  duration_ms: 0.185387
+  type: 'test'
+  ...
+# Subtest: student same name distinct ID accepted
+ok 36 - student same name distinct ID accepted
+  ---
+  duration_ms: 0.258721
+  type: 'test'
+  ...
+# Subtest: student update immutable and retains ID
+ok 37 - student update immutable and retains ID
+  ---
+  duration_ms: 0.759773
+  type: 'test'
+  ...
+# Subtest: upsert append
+ok 38 - upsert append
+  ---
+  duration_ms: 0.996903
+  type: 'test'
+  ...
+# Subtest: duplicate IDs rejected
+ok 39 - duplicate IDs rejected
+  ---
+  duration_ms: 0.450012
+  type: 'test'
+  ...
+# Subtest: duplicate normalized category rejected
+ok 40 - duplicate normalized category rejected
+  ---
+  duration_ms: 0.417068
+  type: 'test'
+  ...
+# Subtest: duplicate restaurant names rejected
+ok 41 - duplicate restaurant names rejected
+  ---
+  duration_ms: 0.497024
+  type: 'test'
+  ...
+# Subtest: restaurant category must exist
+ok 42 - restaurant category must exist
+  ---
+  duration_ms: 0.18544
+  type: 'test'
+  ...
+# Subtest: disabled category retained with restaurant reference
+ok 43 - disabled category retained with restaurant reference
+  ---
+  duration_ms: 0.385974
+  type: 'test'
+  ...
+# Subtest: minimum blank and zero distinct
+ok 44 - minimum blank and zero distinct
+  ---
+  duration_ms: 0.223437
+  type: 'test'
+  ...
+# Subtest: invalid thresholds rejected
+ok 45 - invalid thresholds rejected
+  ---
+  duration_ms: 0.299803
+  type: 'test'
+  ...
+# Subtest: invalid stored threshold rejected
+ok 46 - invalid stored threshold rejected
+  ---
+  duration_ms: 0.202441
+  type: 'test'
+  ...
+# Subtest: date leap and month checks
+ok 47 - date leap and month checks
+  ---
+  duration_ms: 0.108867
+  type: 'test'
+  ...
+# Subtest: date parser normalizes and deduplicates
+ok 48 - date parser normalizes and deduplicates
+  ---
+  duration_ms: 4.433101
+  type: 'test'
+  ...
+# Subtest: invalid temporary closure rejected
+ok 49 - invalid temporary closure rejected
+  ---
+  duration_ms: 0.178393
+  type: 'test'
+  ...
+# Subtest: weekday closure checked with date-only UTC
+ok 50 - weekday closure checked with date-only UTC
+  ---
+  duration_ms: 0.241525
+  type: 'test'
+  ...
+# Subtest: temporary closure checked
+ok 51 - temporary closure checked
+  ---
+  duration_ms: 0.162211
+  type: 'test'
+  ...
+# Subtest: disabled restaurant excluded
+ok 52 - disabled restaurant excluded
+  ---
+  duration_ms: 0.108116
+  type: 'test'
+  ...
+# Subtest: disabled category excluded
+ok 53 - disabled category excluded
+  ---
+  duration_ms: 0.317739
+  type: 'test'
+  ...
+# Subtest: invalid day or repeated weekdays rejected
+ok 54 - invalid day or repeated weekdays rejected
+  ---
+  duration_ms: 0.461359
+  type: 'test'
+  ...
+# Subtest: bad date in stored record rejected
+ok 55 - bad date in stored record rejected
+  ---
+  duration_ms: 0.148376
+  type: 'test'
+  ...
+# Subtest: release backup roundtrip preserves full data in fresh storage
+ok 56 - release backup roundtrip preserves full data in fresh storage
+  ---
+  duration_ms: 9.454807
+  type: 'test'
+  ...
+# Subtest: invalid restore does not reach storage and existing data remain
+ok 57 - invalid restore does not reach storage and existing data remain
+  ---
+  duration_ms: 1.402692
+  type: 'test'
+  ...
+# Subtest: legacy backup is compatible
+ok 58 - legacy backup is compatible
+  ---
+  duration_ms: 0.225182
+  type: 'test'
+  ...
+# Subtest: precache is deterministic, includes shell/icons, changes on changed bytes
+ok 59 - precache is deterministic, includes shell/icons, changes on changed bytes
+  ---
+  duration_ms: 173.15149
+  type: 'test'
+  ...
+# Subtest: precache rejects unexpected backup and missing assets
+ok 60 - precache rejects unexpected backup and missing assets
+  ---
+  duration_ms: 23.812292
+  type: 'test'
+  ...
+# Subtest: worker scope, static offline responses and safe cache cleanup
+ok 61 - worker scope, static offline responses and safe cache cleanup
+  ---
+  duration_ms: 80.964141
+  type: 'test'
+  ...
+# Subtest: full week distinct classes and no source mutation
+ok 62 - full week distinct classes and no source mutation
+  ---
+  duration_ms: 40.553066
+  type: 'test'
+  ...
+# Subtest: two consecutive weeks no same restaurants, 14-day boundary allowed
+ok 63 - two consecutive weeks no same restaurants, 14-day boundary allowed
+  ---
+  duration_ms: 26.563563
+  type: 'test'
+  ...
+# Subtest: closed, inactive restaurants/categories excluded and future conflict considered
+ok 64 - closed, inactive restaurants/categories excluded and future conflict considered
+  ---
+  duration_ms: 58.702181
+  type: 'test'
+  ...
+# Subtest: backtracking avoids dead end when one date has only one category
+ok 65 - backtracking avoids dead end when one date has only one category
+  ---
+  duration_ms: 1.714777
+  type: 'test'
+  ...
+# Subtest: insufficient classes return maximum partial without exceptions
+ok 66 - insufficient classes return maximum partial without exceptions
+  ---
+  duration_ms: 7.233343
+  type: 'test'
+  ...
+# Subtest: locked, skipped, past dates preserved
+ok 67 - locked, skipped, past dates preserved
+  ---
+  duration_ms: 1.622752
+  type: 'test'
+  ...
+# Subtest: one-day redraw preserves other dates
+ok 68 - one-day redraw preserves other dates
+  ---
+  duration_ms: 1.445595
+  type: 'test'
+  ...
+# Subtest: planning does not freeze roster; first confirmation snapshots current students
+ok 69 - planning does not freeze roster; first confirmation snapshots current students
+  ---
+  duration_ms: 1.642521
+  type: 'test'
+  ...
+# Subtest: reroll preserves already saved student choices
+ok 70 - reroll preserves already saved student choices
+  ---
+  duration_ms: 3.449571
+  type: 'test'
+  ...
+# Subtest: skip counts zero and restore retains saved roster
+ok 71 - skip counts zero and restore retains saved roster
+  ---
+  duration_ms: 0.878517
+  type: 'test'
+  ...
+# Subtest: v2 migration keeps roster and old restaurant, v3 invalid flags rejected
+ok 72 - v2 migration keeps roster and old restaurant, v3 invalid flags rejected
+  ---
+  duration_ms: 2.297393
+  type: 'test'
+  ...
+# Subtest: bounded search reports incomplete not infeasible
+ok 73 - bounded search reports incomplete not infeasible
+  ---
+  duration_ms: 0.266461
+  type: 'test'
+  ...
+# Subtest: week spans year and validates Monday
+ok 74 - week spans year and validates Monday
+  ---
+  duration_ms: 0.176825
+  type: 'test'
+  ...
+# Subtest: backup serialization restores v3 schedule flags and roster choices
+ok 75 - backup serialization restores v3 schedule flags and roster choices
+  ---
+  duration_ms: 1.602347
+  type: 'test'
+  ...
+1..75
+# tests 75
+# suites 0
+# pass 75
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1973.094262
+
+Core strict tsc: PASS
+DailyViews.tsx syntax PASS (not full React type check)
+ScheduleView.tsx syntax PASS (not full React type check)
+main.tsx syntax PASS (not full React type check)
+
+Full React type check, Vitest, production build, npm audit, browser/phone, GitHub deployment: NOT RUN in this environment. Local validated lockfile not available.

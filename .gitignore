@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+*.backup.json
+# Local backups (contain student names) and local dependency copies.
+*.bak
+whats-for-dinner-*.json
